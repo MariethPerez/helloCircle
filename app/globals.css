@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/*
+  Hello Circle In design tokens (specs/find-and-detail/design.md, "Visual tokens").
+  Tailwind v4 turns each --color-* below into classes such as bg-cream,
+  text-ink or border-coral. lib/contrast.test.ts reads these values and
+  checks that every text/background pair is at least 4.5:1.
+
+  Mobile first: plain classes are the phone styles; `lg:` adds the
+  wide-screen layout (1024px and up).
+*/
+@theme {
+  --color-cream: #fff8f2;
+  --color-card: #ffffff;
+  --color-chip: #f6e9df;
+  --color-ink: #2e2724;
+  --color-ink-soft: #5c514c;
+  --color-coral: #f2645a;
+  --color-coral-strong: #cc4b41; /* filled buttons and the selected pin, with white text */
+  --color-coral-text: #b83f36; /* coral text links ("All clubs", "What does this mean?") */
+  --color-coral-tint: #fde3df;
+
+  --color-library: #0f766e;
+  --color-library-tint: #ccf1ec;
+  --color-agency: #92400e;
+  --color-agency-tint: #fde9c8;
+  --color-faith: #6d28d9;
+  --color-faith-tint: #ede4fd;
+}
+
+/* The font comes from next/font in app/layout.tsx as a CSS variable. */
+@theme inline {
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem; /* 16px: readable, and stops iOS from zooming into inputs */
+  line-height: 1.5;
+}
+
+/* ---------- Map (components/find/ClubMap.tsx) ---------- */
+
+/* A muted, low-saturation basemap, as in the prototype. */
+.club-tiles {
+  filter: saturate(0.55) brightness(1.05);
+}
+
+/* Map pins: white pills with the session text and a border in the club's
+   type colour; the selected pin is coral-strong with white text. */
+.club-pin {
+  display: inline-block;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  padding: 2px 10px;
+  border-radius: 9999px;
+  border: 2px solid var(--color-ink-soft);
+  background: var(--color-card);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 20px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
+  cursor: pointer;
+}
+.club-pin-library { border-color: var(--color-library); }
+.club-pin-agency { border-color: var(--color-agency); }
+.club-pin-faith { border-color: var(--color-faith); }
+/* Zoomed-out markers: a dot in the type colour with a white ring
+   (20px including the ring, so it is still easy to tap). */
+.club-dot {
+  display: block;
+  width: 20px;
+  height: 20px;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  border: 3px solid #fff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.3);
+  cursor: pointer;
+}
+.club-dot-library { background: var(--color-library); }
+.club-dot-agency { background: var(--color-agency); }
+.club-dot-faith { background: var(--color-faith); }
+.club-pin-selected {
+  background: var(--color-coral-strong);
+  border-color: var(--color-coral-strong);
+  color: #fff;
+}
+
+/* A clear focus ring for keyboard users on every interactive element. */
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
