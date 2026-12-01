@@ -49,6 +49,19 @@ export function FilterBar({ filters, onChange, areaChooser, areaText }: Props) {
       {/* ---------- Phone: swipeable pills ---------- */}
       {/* scroll-px-4 keeps the 16px side margin when a pill snaps into place. */}
       <ul className="-mx-4 flex snap-x scroll-px-4 gap-2 overflow-x-auto px-4 pb-2 lg:hidden" aria-label="Filters">
+        {/* "Near me" first, as on wide screens: it opens the Area panel, where the
+            privacy line is shown before the browser asks for the location (Req 4.6). */}
+        <li>
+          <button
+            type="button"
+            onClick={() => setSheet("area")}
+            aria-haspopup="dialog"
+            className={`${pillBase} ${filters.near && filters.near.kind !== "online" ? pillActive : pillIdle}`}
+          >
+            <Crosshair className="size-4" aria-hidden="true" />
+            Near me
+          </button>
+        </li>
         {pills.map((pill) => (
           <li key={pill.key}>
             <button

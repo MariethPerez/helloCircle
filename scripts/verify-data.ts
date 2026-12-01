@@ -168,7 +168,9 @@ function main(): void {
   try {
     rawText = readFileSync(values.raw, "utf8");
   } catch {
-    errors.push(`Cannot read ${values.raw} to check link sources (run: pdftotext NETLIP.pdf ${values.raw})`);
+    // The PDF and its text are kept out of git (they list staff contacts),
+    // so on another computer this check is skipped instead of failing.
+    console.log(`\n⚠ Skipped the link check: cannot read ${values.raw} (run: pdftotext NETLIP.pdf ${values.raw})`);
   }
   if (rawText) {
     for (const link of findUnsourcedLinks(clubs, rawText)) {

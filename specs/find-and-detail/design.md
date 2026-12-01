@@ -218,7 +218,7 @@ The page follows the detail prototype `docs/prototype/detail-wide-v1.png`. It is
 - **Intro:** the large bubbles illustration and the heading "Find an English club", with the subtitle in `ink-soft`. The prototype's subtitle says "It's free", but one club charges $50 (Bayview Glen), so the subtitle becomes "Practice English with friendly people. Most clubs are free and relaxed."
 - **Filter panel:** a white card with `rounded-3xl` and a soft shadow.
   - On wide screens: four labelled pill-shaped selects in one row, "Day: Any day", "Time: Any time", "Area: Anywhere", "Who can join: Everyone". Below them, two outline pills, "More options" (sliders icon) and "Near me" (target icon), and a helper line: "Sorted by closest. Your location stays on this phone."
-  - On a phone, the same four filters are the sideways-scrolling pills that open bottom sheets, and "Near me" sits inside the Area sheet as its first choice.
+  - On a phone, the same four filters are the sideways-scrolling pills that open bottom sheets. A "Near me" pill comes first in the row and opens the Area sheet, where "Near me" is the first choice with the privacy line. It was added after the first deploy, because users did not find "Near me" inside "Area".
   - The "Area" filter is the `near` filter: Anywhere, Near me, Near a subway station…, and Online.
 - **Results header:** "12 clubs found" in bold, then "Schedules may have changed. Confirm with the organization."
 - **Club card:** a white card with `rounded-3xl`; the selected or hovered card has a 2-pixel coral border. It contains:
