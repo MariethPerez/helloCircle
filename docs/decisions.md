@@ -69,7 +69,7 @@ Last updated: Nov 30, 2026.
   2. The server runs the filters on `clubs.json` with the **same function** as the Find page (`lib/filters.ts`).
   3. The app (not Claude) writes the short answer sentence from the filters and the number of matches. The club cards shown to the user are built from the JSON by club id, not from model text.
   4. If nothing matches, the chatbot says so and suggests the closest options. For an immigration or legal question, it gives a fixed message pointing to an authorized professional or a settlement agency.
-  5. The tool lives in its own module (`lib/tools/`), so another tool can be added later.
+  5. The provider code lives in its own folder (`server/ai/`), so a new provider, or later a document search for RAG, can be added as a new file. (Updated 2026-12-01: the earlier plan was a tool module in `lib/tools/`.)
 - **Model:** `claude-haiku-5-5` with low effort (changed from Opus on 2026-12-01: the task only fills a few fields, and Haiku is faster and much cheaper). It is one constant, so it can be switched to `claude-opus-5-5` if the eval shows too many misses. Use the official `@anthropic-ai/sdk` package.
 - **Replaceable AI provider** (decided 2026-12-01). The rest of the app talks only to a small contract in `server/ai/`, never to a provider's SDK directly:
   - `server/ai/types.ts`: the `AiProvider` interface, whose one job is to turn a question into search parameters.
@@ -79,6 +79,24 @@ Last updated: Nov 30, 2026.
   - Other providers (Gemini in AI Studio, Groq, …) are **not built now**. Adding one later means adding one file that implements `AiProvider` with that provider's official SDK, and changing `AI_PROVIDER` in Vercel. Free tiers may use the questions to improve their products, so the Ask page would need to say so.
   - The API key lives only in `.env.local` and in Vercel's environment variables, never in git or in the chat.
 - Chats are not stored. The conversation lives only in the open page.
+
+## Future phases (not built yet)
+
+Recorded on 2026-12-01 so the next phase starts from these ideas. None of this is built in the prototype.
+
+- **More sources and a database.**
+  - The goal is to bring together clubs from many sources, such as the Toronto Public Library events feed, settlement agencies and community groups.
+  - When there is more than one source, or clubs are edited from an admin page, move from `data/clubs.json` to a database (for example Supabase/Postgres, which has a free plan).
+  - Each club already records `source`, `sourcePage` and `lastVerified`, so the data shape is ready for this.
+- **RAG for general questions.**
+  - Use RAG for questions such as "What is LINC?", "What is a CLB level?" or "How do I get a library card?", answered from official documents with citations.
+  - Clubs stay on structured filters, which are more accurate than retrieval for "What's on Wednesday?".
+  - The chatbot would then have two paths: club search (today) and document search (RAG).
+- **Next.js and Python together, joined by the database.**
+  - **Next.js** stays the only app that answers users: pages, `/api/ask`, and the RAG search at question time. Calling Claude, creating embeddings through an API and querying pgvector in Supabase all work from TypeScript.
+  - **Python** prepares the documents offline, either by hand or as a scheduled job such as GitHub Actions. It reads PDFs and official pages, cleans them, cuts them into chunks, creates embeddings and stores them in Supabase with pgvector. It can also run answer-quality evals.
+  - The two never call each other: Python writes to the database and Next.js reads from it. This avoids a second server to deploy and keep awake.
+  - Add a Python server (FastAPI) only if a question ever needs something that exists only in Python at answer time, such as a custom ML model. That is not the case today.
 
 ## Data shape (target)
 
