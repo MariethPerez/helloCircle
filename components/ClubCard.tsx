@@ -19,9 +19,11 @@ interface Props {
   placeLabel: string;
   selected: boolean;
   onSelect: (id: string) => void;
+  /** Added to the HTML ids when the same club can appear twice on a page (Ask). */
+  idPrefix?: string;
 }
 
-export function ClubCard({ match, placeLabel, selected, onSelect }: Props) {
+export function ClubCard({ match, placeLabel, selected, onSelect, idPrefix = "" }: Props) {
   const { club, distanceKm } = match;
   const href = `/club/${club.id}`;
   const place = distanceKm !== undefined ? `${formatDistance(distanceKm)} · ${placeLabel}` : placeLabel;
@@ -33,8 +35,8 @@ export function ClubCard({ match, placeLabel, selected, onSelect }: Props) {
 
   return (
     <article
-      id={`card-${club.id}`}
-      aria-labelledby={`title-${club.id}`}
+      id={`${idPrefix}card-${club.id}`}
+      aria-labelledby={`${idPrefix}title-${club.id}`}
       onMouseEnter={() => onSelect(club.id)}
       onFocus={() => onSelect(club.id)}
       className={`relative rounded-3xl border-2 bg-card p-4 shadow-sm lg:p-6 ${selected ? "border-coral" : "border-transparent"}`}
@@ -42,7 +44,7 @@ export function ClubCard({ match, placeLabel, selected, onSelect }: Props) {
       <div className="flex gap-3 lg:gap-4">
         <TypeIcon section={club.section} />
         <div className="min-w-0 flex-1">
-          <h2 id={`title-${club.id}`} className="text-[1.0625rem] leading-snug font-extrabold lg:text-2xl">
+          <h2 id={`${idPrefix}title-${club.id}`} className="text-[1.0625rem] leading-snug font-extrabold lg:text-2xl">
             {club.program}
           </h2>
           <p className="text-[0.9375rem] text-ink-soft lg:text-lg">{club.organization}</p>

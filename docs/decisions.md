@@ -65,12 +65,19 @@ Last updated: Nov 30, 2026.
 - **No RAG in this prototype.** The club data is one small structured table, so structured filters are more accurate than retrieval. RAG may come in a later phase, for general questions about LINC, CLB or the library card. Nothing for it is built now: no embeddings, no vector database, no Python service.
 - **PDF extraction** is done with Claude Code during development. The output is `data/clubs.json`, checked by `scripts/verify-data.ts` and by hand against the PDF pages.
 - **Chatbot: question to filters.**
-  1. `/api/ask` sends the question to Claude with one tool, `search_clubs`. The tool's parameters are day, time of day, near a station or area, format, who can join and program type, and it uses `strict: true`.
+  1. `/api/ask` sends the question to Claude and gets back fixed search fields: day, time of day, near a station or online, who can join, program type, women only. (Updated 2026-12-01 in `specs/ask-chatbot/design.md`: structured output with a zod schema instead of a `search_clubs` tool, because the model fills the fields once; the guarantee is the same.)
   2. The server runs the filters on `clubs.json` with the **same function** as the Find page (`lib/filters.ts`).
-  3. Claude writes a short answer. The club cards shown to the user are built from the JSON by club id, not from model text.
+  3. The app (not Claude) writes the short answer sentence from the filters and the number of matches. The club cards shown to the user are built from the JSON by club id, not from model text.
   4. If nothing matches, the chatbot says so and suggests the closest options. For an immigration or legal question, it gives a fixed message pointing to an authorized professional or a settlement agency.
   5. The tool lives in its own module (`lib/tools/`), so another tool can be added later.
-- **Model:** `claude-opus-5-5` with low effort by default, set as one constant so it can be switched to `claude-haiku-5-5` to lower cost. Use the official `@anthropic-ai/sdk` package.
+- **Model:** `claude-haiku-5-5` with low effort (changed from Opus on 2026-12-01: the task only fills a few fields, and Haiku is faster and much cheaper). It is one constant, so it can be switched to `claude-opus-5-5` if the eval shows too many misses. Use the official `@anthropic-ai/sdk` package.
+- **Replaceable AI provider** (decided 2026-12-01). The rest of the app talks only to a small contract in `server/ai/`, never to a provider's SDK directly:
+  - `server/ai/types.ts`: the `AiProvider` interface, whose one job is to turn a question into search parameters.
+  - `server/ai/anthropic.ts`: the provider used now, with the official SDK.
+  - `server/ai/rules.ts`: plan B without AI. It reads days, times of day and station names from the question with simple rules, so the Ask page still works with no API key, after a provider error or when a free quota runs out.
+  - `server/ai/index.ts`: picks the provider from the `AI_PROVIDER` environment variable (`anthropic` or `rules`) and falls back to `rules` when the key is missing.
+  - Other providers (Gemini in AI Studio, Groq, …) are **not built now**. Adding one later means adding one file that implements `AiProvider` with that provider's official SDK, and changing `AI_PROVIDER` in Vercel. Free tiers may use the questions to improve their products, so the Ask page would need to say so.
+  - The API key lives only in `.env.local` and in Vercel's environment variables, never in git or in the chat.
 - Chats are not stored. The conversation lives only in the open page.
 
 ## Data shape (target)

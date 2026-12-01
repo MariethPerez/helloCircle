@@ -9,6 +9,7 @@ const pill = "inline-flex min-h-11 items-center rounded-full px-3 font-bold lg:p
 export function NavLinks() {
   const pathname = usePathname();
   const onFind = pathname === "/" || pathname.startsWith("/club/");
+  const onAsk = pathname === "/ask";
 
   return (
     <nav aria-label="Main">
@@ -23,10 +24,13 @@ export function NavLinks() {
           </Link>
         </li>
         <li>
-          {/* The Ask page arrives with the ask-chatbot spec. */}
-          <span className={`${pill} text-ink-soft`} aria-disabled="true" title="Coming soon">
+          <Link
+            href="/ask"
+            aria-current={onAsk ? "page" : undefined}
+            className={`${pill} ${onAsk ? "bg-coral-tint text-ink" : "text-ink hover:bg-chip"}`}
+          >
             Ask
-          </span>
+          </Link>
         </li>
       </ul>
     </nav>

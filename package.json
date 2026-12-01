@@ -10,15 +10,18 @@
     "test": "vitest run",
     "data:verify": "tsx scripts/verify-data.ts",
     "data:geocode": "tsx scripts/geocode.ts",
-    "data:stations": "tsx scripts/fetch-stations.ts"
+    "data:stations": "tsx scripts/fetch-stations.ts",
+    "eval:ask": "tsx --conditions=react-server scripts/eval-ask.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.84.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-leaflet": "^5.0.0",
+    "server-only": "^0.0.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
