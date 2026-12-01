@@ -1,0 +1,4487 @@
+[
+  {
+    "id": "acces-employment-talk-english-cafe",
+    "organization": "ACCES Employment",
+    "program": "Talk English Café",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "GTA",
+    "scheduleOriginal": "Time and dates Vary – Check Website",
+    "sessions": [
+      {
+        "frequency": "irregular"
+      }
+    ],
+    "howToJoinUrl": "https://accesemployment.ca/events",
+    "linkSource": "netlip",
+    "sourcePage": 4,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "achev-ecc-newcomer-women-oakville",
+    "organization": "Achēv",
+    "program": "English Conversation Circle for Newcomer Women (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident or Convention Refugees with a valid PR card, Confirmation of PR or Notice of Decision",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [
+      "women"
+    ],
+    "format": "in_person",
+    "address": "690 Dorval Dr., Suite 100, Oakville, ON L6K3X9",
+    "outsideToronto": true,
+    "areaOriginal": "Oakville",
+    "scheduleOriginal": "Please contact for details",
+    "sessions": [
+      {
+        "frequency": "irregular"
+      }
+    ],
+    "sourcePage": 4,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.441566,
+    "lng": -79.692823
+  },
+  {
+    "id": "achev-ecc-newcomer-women-virtual",
+    "organization": "Achēv",
+    "program": "English Conversation Circle for Newcomer Women",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident or Convention Refugees with a valid PR card, Confirmation of PR or Notice of Decision",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [
+      "women"
+    ],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 10:00 AM-11:00 AM (Bi-weekly)",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "howToJoinUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=xNk2m4MrCUWl1X7isjV6OIP4r0SxMvpBqRjWMTz8eApUNlpHT1ZZWkVVWkkyMkhCVTJFVzUyUDAxQi4u",
+    "linkSource": "netlip",
+    "sourcePage": 4,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "acsa-ecc-bay-mills",
+    "organization": "ACSA Community Services",
+    "program": "English Conversation Circle (in-person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all Women",
+    "eligibilityCategory": "open",
+    "audience": [
+      "women"
+    ],
+    "format": "in_person",
+    "address": "ACSA Bay Mills Hub at 365 Bay mills Blvd, Scarborough, ON M1T 2G5",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Wednesdays and Fridays 9.30 AM -12.30 PM September to June",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "09:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "09:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Runs September to June.",
+    "sourcePage": 5,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.781226,
+    "lng": -79.300831
+  },
+  {
+    "id": "acsa-ecc-kennedy-road",
+    "organization": "ACSA Community Services",
+    "program": "English Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all Women",
+    "eligibilityCategory": "open",
+    "audience": [
+      "women"
+    ],
+    "format": "in_person",
+    "address": "1911 Kennedy Road Unit 105 3 level, Scarborough, ON M1P 2L9",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Mondays, Tuesdays, and Thursdays 9:00 AM-12:00 PM September to June",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "09:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "09:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "09:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Runs September to June.",
+    "sourcePage": 4,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.767234,
+    "lng": -79.281217
+  },
+  {
+    "id": "acsa-ecc-virtual",
+    "organization": "ACSA Community Services",
+    "program": "English Conversation Circle (Virtual)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all Women",
+    "eligibilityCategory": "open",
+    "audience": [
+      "women"
+    ],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays and Fridays 9.30 AM-12.30 PM September to June",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "09:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "09:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Runs September to June.",
+    "sourcePage": 5,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "afghan-womens-organization-ecc-virtual",
+    "organization": "Afghan Women’s Organization",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Residents; Convention Refugees; Protected person",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 2:00 PM-3:00 PM; Thursdays 3:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "15:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Listed in the directory as two rows (Wednesday and Thursday) with the same program and format.",
+    "sourcePage": 5,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "acct-ecc-arabic-speakers",
+    "organization": "Arab Community Centre of Toronto (ACCT)",
+    "program": "English Conversation Circle (for Arabic Speakers)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all newcomers, PRs, and convention refugees",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "GTA",
+    "scheduleOriginal": "Bi-Weekly sessions (every other Monday at 12:00 PM)",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "12:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "For Arabic speakers.",
+    "howToJoinUrl": "https://www.acctonline.ca",
+    "linkSource": "netlip",
+    "sourcePage": 6,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "acct-ecc-dari-speakers",
+    "organization": "Arab Community Centre of Toronto (ACCT)",
+    "program": "English Conversation Circle (for Dari Speakers)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all newcomers, PRs, convention refugees",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "GTA",
+    "scheduleOriginal": "Bi-Weekly sessions (every other Friday at 2:30 PM)",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "14:30",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "For Dari speakers.",
+    "howToJoinUrl": "https://www.acctonline.ca",
+    "linkSource": "netlip",
+    "sourcePage": 6,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "acct-ecc-turkish-speakers",
+    "organization": "Arab Community Centre of Toronto (ACCT)",
+    "program": "English Conversation Circle (for Turkish Speakers)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all newcomers, PRs, and convention refugees",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "GTA",
+    "scheduleOriginal": "Bi-Weekly sessions (every other Friday at 12:00 PM)",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "12:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "For Turkish speakers.",
+    "howToJoinUrl": "https://www.acctonline.ca",
+    "linkSource": "netlip",
+    "sourcePage": 5,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ccs-basic-english-conversation-group",
+    "organization": "Catholic Crosscultural Services",
+    "program": "Basic English Conversation Group (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident, Convention Refugee or Live-in Caregiver, limited spots for Refugee Claimants",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "SIP 3227 Eglinton Ave. E., Unit 135, Toronto, ON M1J 3M5",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Saturdays 11:00 AM-1:00 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "11:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Limited spots for refugee claimants.",
+    "sourcePage": 6,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.743604,
+    "lng": -79.214649
+  },
+  {
+    "id": "ccs-conversation-group-basic-level",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Group Basic Level (0–2)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Residents, Convention Refugees, and Protected Persons Limited spots available for Refugee Claimants",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "3227 Eglinton Ave East unit 135, Scarborough, ON M1J 3M5",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Saturdays 10:00 AM-12:30 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "10:00",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Basic level (CLB 0–2). Limited spots for refugee claimants.",
+    "sourcePage": 8,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.743604,
+    "lng": -79.214649
+  },
+  {
+    "id": "ccs-conversation-group-intermediate-advanced",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Group Intermediate–Advanced Level (3–5)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Residents, Convention Refugees, and Protected Persons Limited spots available for Refugee Claimants",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "3227 Eglinton Ave East unit 135, Scarborough, ON M1J 3M5",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Saturdays 10:00 AM-12:30 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "10:00",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate–advanced level (CLB 3–5). Limited spots for refugee claimants.",
+    "sourcePage": 8,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.743604,
+    "lng": -79.214649
+  },
+  {
+    "id": "ccs-ecc-newcomers-eglinton",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Circle for Newcomers (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident, Convention Refugee or Live-in Caregiver",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "SIP 3227 Eglinton Ave. E., Unit 135, Toronto, ON M1J 3M5",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Mondays and Fridays 10:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 6,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.743604,
+    "lng": -79.214649
+  },
+  {
+    "id": "ccs-ecc-newcomers-lawrence",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Circle for Newcomers (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "PR, Conventional refugees, Live-in Caregivers",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "The Settlement Resources Networking Hub, 3495 Lawrence Ave E, Scarborough, ON M1H 1B3",
+    "lat": 43.758685,
+    "lng": -79.228998,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 4:00 PM– 5:30PM Wednesdays 2:00 PM – 3:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "16:00",
+        "end": "17:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "14:00",
+        "end": "15:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 6,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ccs-ecc-newcomers-swis-virtual",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Circle for Newcomers",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Everyone (through SWIS)",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Mondays 1:00 PM-2:15 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "13:00",
+        "end": "14:15",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Offered through SWIS (Settlement Workers in Schools).",
+    "sourcePage": 7,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ccs-ecc-swis-leacock-hub",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Circle for Newcomers",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "SWIS hub students",
+    "eligibilityCategory": "members_only",
+    "audience": [
+      "students"
+    ],
+    "format": "in_person",
+    "address": "SWIS - Leacock Hub - 2450 Birchmount Rd, Scarborough, ON M1T 2M5",
+    "lat": 43.786095,
+    "lng": -79.300587,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays and Thursdays 11:30 AM - 12:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "11:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "11:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For students of the SWIS (Settlement Workers in Schools) hub.",
+    "sourcePage": 7,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ccs-english-conversation-group-virtual",
+    "organization": "Catholic Crosscultural Services",
+    "program": "English Conversation Group",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Everyone",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Mondays & Tuesdays 10:00 AM-11:30 AM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 7,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ccs-family-conversation-circle-eglinton",
+    "organization": "Catholic Crosscultural Services",
+    "program": "Family Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident, Convention Refugee or Live-in Caregiver parents with children",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [
+      "families"
+    ],
+    "format": "in_person",
+    "address": "SIP 3227 Eglinton Ave. E., Unit 135, Toronto, ON M1J 3M5",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Saturdays 1:30 PM-3:30 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "13:30",
+        "end": "15:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For parents with children.",
+    "sourcePage": 7,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.743604,
+    "lng": -79.214649
+  },
+  {
+    "id": "ccs-family-conversation-circle-lawrence",
+    "organization": "Catholic Crosscultural Services",
+    "program": "Family Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Resident, Convention Refugee or Live-in Caregiver parents with children",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [
+      "families"
+    ],
+    "format": "in_person",
+    "address": "The Settlement Resources Networking Hub, 3495 Lawrence Ave E, Scarborough, ON M1H 1B3",
+    "lat": 43.758685,
+    "lng": -79.228998,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Saturdays 11:00 AM-1:00 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "11:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For parents with children.",
+    "sourcePage": 7,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "cics-ecc-advanced-virtual",
+    "organization": "Centre for Immigrant & Community Services (CICS)",
+    "program": "English Conversation Circle Advanced",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 1:00 PM-2:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "13:00",
+        "end": "14:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Advanced level.",
+    "sourcePage": 8,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "cics-ecc-beginner-virtual",
+    "organization": "Centre for Immigrant & Community Services (CICS)",
+    "program": "English Conversation Circle Beginner",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 3:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "15:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner level.",
+    "sourcePage": 9,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "cics-ecc-north-york-central-library",
+    "organization": "Centre for Immigrant & Community Services (CICS)",
+    "program": "English Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "North York Central Library, 5120 Yonge St, North York, ON M2N 5N9",
+    "lat": 43.768131,
+    "lng": -79.414799,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Thursdays 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 8,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "costi-click-connect-communicate-clb-1-3",
+    "organization": "COSTI",
+    "program": "Click, Connect, Communicate",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent residents; Convention refugees; Refugee claimants",
+    "eligibilityCategory": "ircc_and_claimants",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "CLB 1-3 Wednesdays 7:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "19:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Level CLB 1–3.",
+    "howToJoinUrl": "https://www.costi.org/programs/program_details.php?sid=63&pid=4&id=243",
+    "linkSource": "netlip",
+    "sourcePage": 9,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "costi-click-connect-communicate-clb-3-4",
+    "organization": "COSTI",
+    "program": "Click, Connect, Communicate",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent residents; Convention refugees; Refugee claimants",
+    "eligibilityCategory": "ircc_and_claimants",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "CLB 3-4 Fridays 3:00 PM -4:00 PM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "15:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Level CLB 3–4. The directory leaves the format blank for this row; the CLB 1–3 group of the same program is virtual.",
+    "howToJoinUrl": "https://www.costi.org/programs/program_details.php?sid=63&pid=4&id=243",
+    "linkSource": "netlip",
+    "sourcePage": 9,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "costi-click-connect-communicate-clb-5-8",
+    "organization": "COSTI",
+    "program": "Click, Connect, Communicate",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent residents; Convention refugees; Refugee claimants",
+    "eligibilityCategory": "ircc_and_claimants",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "CLB 5-8 Thursdays 3:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "15:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Level CLB 5–8. The directory leaves the format blank for this row; the CLB 1–3 group of the same program is virtual.",
+    "howToJoinUrl": "https://www.costi.org/programs/program_details.php?sid=63&pid=4&id=243",
+    "linkSource": "netlip",
+    "sourcePage": 9,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "culturelink-ecc-scarborough-civic-centre-library",
+    "organization": "CultureLink",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "Scarborough Civic Centre Library",
+    "lat": 43.772411,
+    "lng": -79.25709,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Mondays 6:00 PM-7:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 10,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "futfs-esl-intermediate-advanced",
+    "organization": "For You Telecare Family Service (FUTFS)",
+    "program": "ESL Classes Intermediate-Advanced (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "200 Finch West, Suite 221, Yonge Centre Plus, North York, ON M2R 3W4",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 10:30 AM- 12:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:30",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate–advanced level.",
+    "sourcePage": 11,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.77642,
+    "lng": -79.432162
+  },
+  {
+    "id": "iwoo-504-english-words",
+    "organization": "Iranian Women Organization of Ontario (IWOO)",
+    "program": "504 English Words Group Learning",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays 10:00 AM- 11:00 AM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "howToJoinUrl": "https://iwontario.com/settlement-newcomer/",
+    "linkSource": "netlip",
+    "sourcePage": 11,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "iwoo-conversation-class-basic",
+    "organization": "Iranian Women Organization of Ontario (IWOO)",
+    "program": "English Conversation Class – Basic Level",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "1761 Sheppard Ave E, Ground Floor, North York, ON M2J 0A5",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 12:00 PM – 1:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "12:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Basic level.",
+    "howToJoinUrl": "https://iwontario.com/settlement-newcomer/",
+    "linkSource": "netlip",
+    "sourcePage": 11,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.775487,
+    "lng": -79.343228
+  },
+  {
+    "id": "iwoo-conversation-class-intermediate",
+    "organization": "Iranian Women Organization of Ontario (IWOO)",
+    "program": "English Intermediate Conversation Class",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "1761 Sheppard Ave E, Ground Floor, North York, ON M2J 0A5",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Thursdays 4:00 PM-6:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "16:00",
+        "end": "18:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate level.",
+    "howToJoinUrl": "https://iwontario.com/settlement-newcomer/",
+    "linkSource": "netlip",
+    "sourcePage": 12,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.775487,
+    "lng": -79.343228
+  },
+  {
+    "id": "iwoo-lets-speak-english",
+    "organization": "Iranian Women Organization of Ontario (IWOO)",
+    "program": "Let’s Speak English",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 9:30 AM-10:45 AM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "09:30",
+        "end": "10:45",
+        "frequency": "weekly"
+      }
+    ],
+    "howToJoinUrl": "https://iwontario.com/settlement-newcomer/",
+    "linkSource": "netlip",
+    "sourcePage": 11,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "jias-ecc-virtual",
+    "organization": "JIAS Toronto",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all but priority given to IRCC eligible",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 1:00 PM & 7:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "13:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "The registration form includes a link to register as a JIAS client first.",
+    "howToJoinUrl": "https://linktr.ee/jiaslanguageprograms",
+    "linkSource": "netlip",
+    "sourcePage": 12,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ldat-english-from-zero",
+    "organization": "Learning Disability Association of Toronto",
+    "program": "English from Zero (Absolute beginners) (In-person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees) Learning Disabilities or ADHD welcome (no diagnosis required, all welcome)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "121 Willowdale Ave, North York, ON M2N 6A3",
+    "lat": 43.765115,
+    "lng": -79.399858,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 1:00 PM-2:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "13:00",
+        "end": "14:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For absolute beginners. Learning disabilities or ADHD welcome; no diagnosis required.",
+    "sourcePage": 12,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ldat-linc-support",
+    "organization": "Learning Disability Association of Toronto",
+    "program": "LINC Support (1:1 & small group, all CLB level)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees) Learning Disabilities or ADHD welcome (no diagnosis required, all welcome)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "hybrid",
+    "address": "121 Willowdale Ave, North York, ON M2N 6A3",
+    "lat": 43.765115,
+    "lng": -79.399858,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Mon – Fri Per request",
+    "sessions": [
+      {
+        "frequency": "irregular"
+      }
+    ],
+    "notes": "One-to-one and small-group support for LINC learners at all CLB levels, Monday to Friday by request. Learning disabilities or ADHD welcome; no diagnosis required.",
+    "sourcePage": 12,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "malvern-frc-speak-easy",
+    "organization": "Malvern Family Resource Centre",
+    "program": "Speak Easy Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "hybrid",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 10:00 AM - 11:30 AM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Hybrid: in person and virtual. The directory gives no address.",
+    "sourcePage": 13,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "new-circles-english-literacy",
+    "organization": "New Circles Community Services",
+    "program": "English Literacy (beginner-low intermediate) (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "Permanent Residents, Convention Refugees, Refugee Claimants (all welcome)",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "44 Mobile Drive, Toronto, ON M4A 2P2",
+    "lat": 43.7247,
+    "lng": -79.317988,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 11:00 AM-1:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "11:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner to low-intermediate level.",
+    "sourcePage": 13,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "nych-ecc-cclcs-yonge",
+    "organization": "North York Community House",
+    "program": "English Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "Canadian Centre for Language and Cultural Studies (CCLCS), 5734 Yonge Street, 2nd Floor, North York, ON M2M 4E7",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 2:30 PM-4:15 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "14:30",
+        "end": "16:15",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 14,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.782701,
+    "lng": -79.41668
+  },
+  {
+    "id": "nych-ecc-ucsst-bloor",
+    "organization": "North York Community House",
+    "program": "English Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "address": "UCSST - 2445 Bloor St. W, Toronto, ON M6S 1P7",
+    "lat": 43.649177,
+    "lng": -79.484334,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Fridays 12:00 PM-1:00 PM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "12:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 14,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "nych-ecc-virtual",
+    "organization": "North York Community House",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Mondays 6:30 PM-7:30 PM; Wednesdays 5:00 PM-6:00 PM; Fridays 11:00 AM- 12:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:30",
+        "end": "19:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "17:00",
+        "end": "18:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "11:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Listed in the directory as three rows (pages 13–14) with the same program and format.",
+    "sourcePage": 13,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "nych-english-development-skills",
+    "organization": "North York Community House",
+    "program": "English Development Skills",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 6:00 PM-7:15 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "19:15",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 13,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "nych-music-noon-hour",
+    "organization": "North York Community House",
+    "program": "Music Noon Hour",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "IRCC eligible (Permanent Residents and Convention Refugees)",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Thursdays 12:00 PM – 1:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "12:00",
+        "end": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 14,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ptp-ecc-virtual",
+    "organization": "Pathway to Possibilities (PTP)",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Residents; Convention Refugees; Protected Persons; Live-In Caregivers",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays 10:00 AM-12:00 PM; Tuesdays 1:00 PM-3:00 PM; Wednesdays 10:00 AM-12:00 PM; Fridays 1:00 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "13:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "13:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Listed in the directory as four rows (pages 15–16) with the same program and format.",
+    "howToJoinUrl": "https://ptp.ca/english-conversation-circle/",
+    "linkSource": "netlip",
+    "sourcePage": 15,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "polycultural-ecc-eglinton",
+    "organization": "Polycultural Immigrant and Community Services",
+    "program": "English Conversation Circle (in person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Priority for Permanent Resident and Convention Refugees",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "Polycultural - 3225 Eglinton Ave. E. Unit 101B, Scarborough, ON M1J 2H7",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 2:00 PM – 3:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Run by the Scarborough South office.",
+    "sourcePage": 16,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.74342,
+    "lng": -79.21618
+  },
+  {
+    "id": "polycultural-ecc-seniors-virtual",
+    "organization": "Polycultural Immigrant and Community Services",
+    "program": "English Conversation Circle for Seniors",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Age 55+ (No Immigration Status Restriction)",
+    "eligibilityCategory": "open",
+    "audience": [
+      "seniors_55"
+    ],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Wednesdays 7:00 PM – 8:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "19:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For people aged 55 and over. No immigration status restriction. Run by the Scarborough North office.",
+    "sourcePage": 16,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "polycultural-ecc-virtual",
+    "organization": "Polycultural Immigrant and Community Services",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Priority for Permanent Resident and Convention Refugees",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 10:00 AM – 11:00 AM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Run by the Scarborough North office.",
+    "sourcePage": 16,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "rexdale-womens-centre-ecc",
+    "organization": "Rexdale Women’s Centre",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "21 Panorama Court, Etobicoke, ON M9V 4E3",
+    "lat": 43.746311,
+    "lng": -79.581547,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke",
+    "scheduleOriginal": "Tuesdays 4:00 PM-6:00 PM; Wednesdays 5:30 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "16:00",
+        "end": "18:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "17:30",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Listed in the directory as two rows (Tuesday and Wednesday) with the same program and place.",
+    "sourcePage": 17,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "rexdale-womens-centre-ecc-seniors",
+    "organization": "Rexdale Women’s Centre",
+    "program": "English Conversation Circle for Seniors",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "21 Panorama Court, Etobicoke, ON M9V 4E3",
+    "lat": 43.746311,
+    "lng": -79.581547,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke",
+    "scheduleOriginal": "Thursdays 10:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For seniors (the directory gives no age).",
+    "sourcePage": 16,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "salvation-army-thl-ecc-beginner",
+    "organization": "The Salvation Army (Toronto Harbour Light Ministries)",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [
+      "faith"
+    ],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Beginner: Monday-Thursday 12:00 PM - 1:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "12:00",
+        "end": "13:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "12:00",
+        "end": "13:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "12:00",
+        "end": "13:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "12:00",
+        "end": "13:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner level. Also listed in the faith-based table (page 38).",
+    "howToJoinUrl": "https://torontoharbourlight.ca/free-english-classes/",
+    "linkSource": "netlip",
+    "sourcePage": 17,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "salvation-army-thl-ecc-high-intermediate",
+    "organization": "The Salvation Army (Toronto Harbour Light Ministries)",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [
+      "faith"
+    ],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "High Intermediate: Monday-Thursday 9:00 AM- 11:30 AM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "09:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "09:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "09:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "09:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "High intermediate level. Also listed in the faith-based table (page 38).",
+    "howToJoinUrl": "https://torontoharbourlight.ca/free-english-classes/",
+    "linkSource": "netlip",
+    "sourcePage": 17,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "salvation-army-thl-ecc-intermediate",
+    "organization": "The Salvation Army (Toronto Harbour Light Ministries)",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [
+      "faith"
+    ],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Intermediate: Monday-Thursday 1:30 PM – 3:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "13:30",
+        "end": "15:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "13:30",
+        "end": "15:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "13:30",
+        "end": "15:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "13:30",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate level. Also listed in the faith-based table (page 38).",
+    "howToJoinUrl": "https://torontoharbourlight.ca/free-english-classes/",
+    "linkSource": "netlip",
+    "sourcePage": 17,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "salvation-army-thl-online-conversation-club",
+    "organization": "The Salvation Army (Toronto Harbour Light Ministries)",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [
+      "faith"
+    ],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Online English Conversation Club: Mondays and Wednesdays 7:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "19:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Online English Conversation Club. Also listed in the faith-based table (page 38).",
+    "howToJoinUrl": "https://torontoharbourlight.ca/free-english-classes/",
+    "linkSource": "netlip",
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tng-advanced-conversation-group",
+    "organization": "TNG Community Services",
+    "program": "Advanced English Conversation Group",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Age 18+ Permanent Residents; Convention Refugees",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "in_person",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 10:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Advanced level. The directory gives no place or format for this row.",
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tno-ecc-thorncliffe",
+    "organization": "TNO-The Neighbourhood Organization",
+    "program": "English Conversation Circle (In person)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all newcomers, Must be 18 years of age or older",
+    "eligibilityCategory": "open",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "in_person",
+    "address": "TNO-Thorncliffe Park Community Hub, 45 Overlea Blvd, Unit 200, Toronto, ON M4H 1C3",
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays and Wednesdays 5:00 PM – 7:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "17:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "17:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.705656,
+    "lng": -79.346133
+  },
+  {
+    "id": "university-settlement-ecc-virtual",
+    "organization": "University Settlement",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 2:30 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "14:30",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "university-settlement-english-writing",
+    "organization": "University Settlement",
+    "program": "English Writing",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesday 2:30 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "14:30",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "warden-woods-ecc",
+    "organization": "Warden Woods Community Centre",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 10:30 AM-11:30 AM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:30",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "In person. The directory gives no address.",
+    "sourcePage": 18,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "woodgreen-esl-social-club",
+    "organization": "WoodGreen Community Services",
+    "program": "ESL Social Club for Newcomers",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Permanent Residents, Convention Refugees, live-in caregivers, and Government Assisted Refugees",
+    "eligibilityCategory": "ircc_eligible",
+    "audience": [],
+    "format": "in_person",
+    "outsideToronto": false,
+    "scheduleOriginal": "Monday to Friday 9:00 AM-5:00 PM & 6:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "09:00",
+        "end": "17:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "09:00",
+        "end": "17:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "09:00",
+        "end": "17:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "09:00",
+        "end": "17:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "09:00",
+        "end": "17:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "fri",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "The directory gives no place or format for this row; check the program page.",
+    "howToJoinUrl": "https://www.woodgreen.org/programs/community-connections",
+    "linkSource": "netlip",
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wwcc-abc-circle-time",
+    "organization": "Working Women Community Centre (WWCC)",
+    "program": "ABC Circle Time",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays 1:30 PM-2:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "13:30",
+        "end": "14:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wwcc-chatting-hour",
+    "organization": "Working Women Community Centre (WWCC)",
+    "program": "Chatting Hour",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 5:30 PM-6:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "17:30",
+        "end": "18:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wwcc-conversation-club-tuesday",
+    "organization": "Working Women Community Centre (WWCC)",
+    "program": "Conversation Club",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 2:45 PM-3:45 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "14:45",
+        "end": "15:45",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "The directory's program name includes the facilitator's first name, which is left out here.",
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wwcc-speak-up-wednesday",
+    "organization": "Working Women Community Centre (WWCC)",
+    "program": "Speak Up",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 2:45 PM-3:45PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "14:45",
+        "end": "15:45",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "The directory's program name includes the facilitator's first name, which is left out here.",
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wwcc-talk-and-learn-friday",
+    "organization": "Working Women Community Centre (WWCC)",
+    "program": "Talk and Learn",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Fridays 2:45 PM-3:45 PM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "14:45",
+        "end": "15:45",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "The directory's program name includes the facilitator's first name, which is left out here.",
+    "sourcePage": 19,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "ymca-friendly-english-conversation",
+    "organization": "YMCA-Newcomer Information Centre",
+    "program": "Friendly English Conversation (FEC)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to newcomers to Canada who are Permanent Residents, Convention Refugees, or Protected Persons. Participants must be members of the YMCA Newcomer Information Centre (please bring your immigration document to register).",
+    "eligibilityCategory": "members_only",
+    "audience": [],
+    "format": "in_person",
+    "address": "The Barrett YMCA Centre, 365 Bloor Street East, 18th Floor, Toronto, ON M4W 3L4",
+    "outsideToronto": false,
+    "areaOriginal": "Downtown",
+    "scheduleOriginal": "On the second and fourth Tuesdays of the month. 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "Second and fourth Tuesdays of the month. Bring your immigration document to register.",
+    "sourcePage": 21,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.671782,
+    "lng": -79.377879
+  },
+  {
+    "id": "ymca-newcomer-english-chat",
+    "organization": "YMCA-Newcomer Information Centre",
+    "program": "Newcomer English Chat (NEC)",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to newcomers to Canada who are Permanent Residents, Convention Refugees, or Protected Persons. Participants must be members of the YMCA Newcomer Information Centre (please bring your immigration document to register).",
+    "eligibilityCategory": "members_only",
+    "audience": [],
+    "format": "in_person",
+    "address": "The Barrett YMCA Centre, 365 Bloor Street East, 18th Floor, Toronto, ON M4W 3L4",
+    "outsideToronto": false,
+    "areaOriginal": "Downtown",
+    "scheduleOriginal": "First and third Wednesdays of the month. 3:00 PM -4:30 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "15:00",
+        "end": "16:30",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "First and third Wednesdays of the month. Bring your immigration document to register.",
+    "sourcePage": 21,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.671782,
+    "lng": -79.377879
+  },
+  {
+    "id": "ymca-steps-to-english-fluency",
+    "organization": "YMCA-Newcomer Information Centre",
+    "program": "English Conversation Circle – Steps to English Fluency",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to Permanent Residents, Convention Refugees or Protected Persons. Participants must be members of the YMCA Newcomer Information Centre (Pre-registration required)",
+    "eligibilityCategory": "members_only",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 3:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "15:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Pre-registration required.",
+    "sourcePage": 20,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "yecc-ecc",
+    "organization": "Yonge Eglinton Community Centre",
+    "program": "English Conversation Circle",
+    "section": "agency",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "160 Eglinton Avenue East @ Redpath, Toronto, ON M4P 3B5",
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Mondays 6:30 PM- 7:30 PM; Wednesdays 6:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:30",
+        "end": "19:30",
+        "frequency": "weekly"
+      },
+      {
+        "day": "wed",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Listed in the directory as two rows (Monday and Wednesday) with the same program and place.",
+    "howToJoinUrl": "https://yongeeglintoncc.com/newcomer-support/",
+    "linkSource": "netlip",
+    "sourcePage": 22,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.708015,
+    "lng": -79.393587
+  },
+  {
+    "id": "tpl-albert-campbell-ecc",
+    "organization": "Albert Campbell Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "496 Birchmount Rd, Toronto, ON M1K 1N8",
+    "lat": 43.708061,
+    "lng": -79.269299,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough South West",
+    "scheduleOriginal": "Tuesdays 7:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "19:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-albion-esl-reading-circle",
+    "organization": "Albion Library",
+    "program": "ESL Reading Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "Rexdale Women’s Centre",
+    "programType": "other",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1515 Albion Road, Toronto, ON M9V 1B2",
+    "lat": 43.739871,
+    "lng": -79.58481,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Mondays 4:30 PM-5:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "16:30",
+        "end": "17:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-amesbury-park-ecc",
+    "organization": "Amesbury Park Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1565 Lawrence Avenue West, Toronto, ON M6L 1A8",
+    "lat": 43.706433,
+    "lng": -79.485786,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 7:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "19:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-annette-ecc",
+    "organization": "Annette Library",
+    "program": "LSP- English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "145 Annette Street, Toronto, ON M6P 1P3",
+    "lat": 43.663285,
+    "lng": -79.466372,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 6:30 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:30",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-barbara-frum-ecc",
+    "organization": "Barbara Frum Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "North York Community House",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "20 Covington Road, Toronto, ON M6A 3C1",
+    "lat": 43.720779,
+    "lng": -79.432183,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 2:30 PM-3:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "14:30",
+        "end": "15:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-bloor-gladstone-ecc",
+    "organization": "Bloor Gladstone Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "1101 Bloor Street W, Toronto, ON M6H 1M7",
+    "lat": 43.659906,
+    "lng": -79.434125,
+    "outsideToronto": false,
+    "areaOriginal": "Davenport",
+    "scheduleOriginal": "Mondays 6:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Also listed in the agency table (page 9) as \"English Conversation Circle\" by CultureLink.",
+    "sourcePage": 23,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-brentwood-ecc",
+    "organization": "Brentwood Public Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "36 Brentwood Road North, Toronto, ON M8X 2B5",
+    "lat": 43.647366,
+    "lng": -79.514279,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke Lakeshore",
+    "scheduleOriginal": "Tuesdays 7:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "19:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 24,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-city-hall-ecc",
+    "organization": "City Hall Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Nathan Phillips Square, 100 Queen Street West, Toronto, ON M5H 2N3",
+    "lat": 43.652036,
+    "lng": -79.384103,
+    "outsideToronto": false,
+    "areaOriginal": "Spadina Fort York",
+    "scheduleOriginal": "Mondays 4:00 PM-5:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "16:00",
+        "end": "17:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 24,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-danforth-coxwell-advanced-ecc",
+    "organization": "Danforth/Coxwell Library",
+    "program": "Advanced English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "WoodGreen Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1675 Danforth Avenue, Toronto, ON M4C 5P2",
+    "outsideToronto": false,
+    "areaOriginal": "Beaches East York",
+    "scheduleOriginal": "Thursdays (Advanced) 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Advanced level. Registration with WoodGreen is required; you will be asked for your full legal name and your CLB level. The directory lists 675 Danforth Avenue; the library is at 1675 Danforth Avenue (checked on OpenStreetMap, 2026-11-30).",
+    "sourcePage": 24,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.683643,
+    "lng": -79.321403
+  },
+  {
+    "id": "tpl-danforth-coxwell-ecc",
+    "organization": "Danforth/Coxwell Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "WoodGreen Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1675 Danforth Avenue, Toronto, ON M4C 5P2",
+    "outsideToronto": false,
+    "areaOriginal": "Beaches East York",
+    "scheduleOriginal": "Mondays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Registration with WoodGreen is required; you will be asked for your full legal name and your CLB level. The directory lists 675 Danforth Avenue; the library is at 1675 Danforth Avenue (checked on OpenStreetMap, 2026-11-30).",
+    "sourcePage": 24,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.683643,
+    "lng": -79.321403
+  },
+  {
+    "id": "tpl-daniel-g-hill-ecc",
+    "organization": "Daniel G. Hill Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "620 Jane Street, Toronto, ON M6S 4A6",
+    "lat": 43.665446,
+    "lng": -79.491441,
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 11:00 AM - 12:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "11:00",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Practice English weekly in a small group with support from CultureLink mentors. Register by calling the branch. Also listed in the agency table (page 11) as \"English Conversation Circle\" by CultureLink.",
+    "sourcePage": 25,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-elmbrook-ecc",
+    "organization": "Elmbrook Public Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "2 Elmbrook Crescent, Toronto, ON M9C 5B4",
+    "lat": 43.660134,
+    "lng": -79.583886,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke",
+    "scheduleOriginal": "Thursdays 6:30 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:30",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 25,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-flemington-ecc",
+    "organization": "Flemington Public Library",
+    "program": "English Conversation Circle for beginners",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "TNO - The Neighbourhood Organization",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "in_person",
+    "address": "29 St. Dennis Drive, Toronto, ON M3C 3J3",
+    "lat": 43.71812,
+    "lng": -79.332,
+    "outsideToronto": false,
+    "areaOriginal": "Don Valley East",
+    "scheduleOriginal": "Mondays 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For beginners. Registration required. Adults 18+ are welcome. Register with TNO or at the branch.",
+    "sourcePage": 25,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-flemington-ecc-women",
+    "organization": "Flemington Public Library",
+    "program": "LSP- English Conversation Circle with Women",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "TNO - The Neighbourhood Organization",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [
+      "women"
+    ],
+    "format": "in_person",
+    "address": "29 St. Dennis Drive, Toronto, ON M3C 3J3",
+    "lat": 43.71812,
+    "lng": -79.332,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Fridays 10:00 AM-11:30 AM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For women.",
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-forest-hill-ecc",
+    "organization": "Forest Hill Public Library",
+    "program": "English Conversation Circle for beginners",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "700 Eglinton Avenue W, Toronto, ON M5N 1B9",
+    "lat": 43.702367,
+    "lng": -79.420625,
+    "outsideToronto": false,
+    "areaOriginal": "Eglinton Lawrence",
+    "scheduleOriginal": "Tuesdays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For beginners. Also listed in the agency table (page 10) as \"English Conversation Circle\" by CultureLink.",
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-fort-york-ecc",
+    "organization": "Fort York Public Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "190 Fort York Boulevard, Toronto, ON M5V 0E7",
+    "lat": 43.639198,
+    "lng": -79.400341,
+    "outsideToronto": false,
+    "areaOriginal": "Spadina Fort York",
+    "scheduleOriginal": "Saturdays 9:30 AM-10:30 AM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "09:30",
+        "end": "10:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-high-park-ecc",
+    "organization": "High Park Public Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "228 Roncesvalles Avenue, Toronto, ON M6R 2L7",
+    "lat": 43.645095,
+    "lng": -79.448961,
+    "outsideToronto": false,
+    "areaOriginal": "Parkdale High Park",
+    "scheduleOriginal": "Tuesdays 2:30 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "14:30",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-lillian-h-smith-ecc",
+    "organization": "Lillian H. Smith Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "239 College Street, Toronto, ON M5T 1R5",
+    "lat": 43.657943,
+    "lng": -79.398365,
+    "outsideToronto": false,
+    "areaOriginal": "University Rosedale",
+    "scheduleOriginal": "Mondays 2:00 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-malvern-ecc",
+    "organization": "Malvern Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "30 Sewells Road, Toronto, ON M1B 3G5",
+    "lat": 43.808567,
+    "lng": -79.216122,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Fridays 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 26,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-maria-a-shchuka-ecc",
+    "organization": "Maria A. Shchuka Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1745 Eglinton Avenue West, Toronto, ON M6E 2H4",
+    "lat": 43.696099,
+    "lng": -79.447282,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto St. Paul’s",
+    "scheduleOriginal": "Tuesdays 6:00 PM-7:15 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "19:15",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 27,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-maryvale-ecc",
+    "organization": "Maryvale Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Parkway Mall, 85 Ellesmere Road, Unit 22, Toronto, ON M1R 4B9",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto St. Paul’s",
+    "scheduleOriginal": "Saturdays 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 27,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.757039,
+    "lng": -79.312082
+  },
+  {
+    "id": "tpl-mimico-centennial-ecc",
+    "organization": "Mimico Centennial Library",
+    "program": "LSP-English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "47 Station Road, Toronto, ON M8V 2R1",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 27,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.614778,
+    "lng": -79.493722
+  },
+  {
+    "id": "tpl-mount-dennis-ecc",
+    "organization": "Mount Dennis Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "1123 Weston Road, Toronto, ON M6N 3S3",
+    "lat": 43.686609,
+    "lng": -79.488225,
+    "outsideToronto": false,
+    "areaOriginal": "York South Weston",
+    "scheduleOriginal": "Mondays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Practice English weekly in a small group with support from CultureLink mentors. Also listed in the agency table (page 10) as \"English Conversation Circle\" by CultureLink.",
+    "sourcePage": 27,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-new-toronto-ecc",
+    "organization": "New Toronto Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "CultureLink Settlement & Community Services",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all with priority for permanent residents, Convention refugees and other protected persons",
+    "eligibilityCategory": "priority_ircc",
+    "audience": [],
+    "format": "in_person",
+    "address": "110 Eleventh Street, Toronto, ON M8V 3G5",
+    "lat": 43.599049,
+    "lng": -79.509604,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke Lakeshore",
+    "scheduleOriginal": "Thursdays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Register at the branch or with CultureLink. Also listed in the agency table (page 10) as \"English Conversation Circle\" by CultureLink.",
+    "sourcePage": 27,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-north-york-central-ecc",
+    "organization": "North York Central Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "5120 Yonge Street, Toronto, ON M2N 5N9",
+    "lat": 43.768131,
+    "lng": -79.414799,
+    "outsideToronto": false,
+    "areaOriginal": "Willowdale",
+    "scheduleOriginal": "Thursdays 2:00 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-northern-district-ecc",
+    "organization": "Northern District Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "40 Orchard View Boulevard, Toronto, ON M4R 1B9",
+    "lat": 43.70838,
+    "lng": -79.400068,
+    "outsideToronto": false,
+    "areaOriginal": "Eglinton Lawrence",
+    "scheduleOriginal": "Thursdays 2:00 PM-3:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "14:00",
+        "end": "15:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-parkdale-ecc",
+    "organization": "Parkdale Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1303 Queen Street West, Toronto, ON M6K 1L6",
+    "lat": 43.641309,
+    "lng": -79.433179,
+    "outsideToronto": false,
+    "areaOriginal": "York South Weston",
+    "scheduleOriginal": "Saturdays 2:00 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "notes": "The directory lists 303 Queen Street West; the library is at 1303 Queen Street West (checked on OpenStreetMap, 2026-11-30)."
+  },
+  {
+    "id": "tpl-parliament-street-ecc",
+    "organization": "Parliament Street Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "269 Gerrard Street East, Toronto, ON M5A 2G3",
+    "lat": 43.661964,
+    "lng": -79.368208,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto Centre",
+    "scheduleOriginal": "Mondays 6:00 PM-7:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-port-union-ecc",
+    "organization": "Port Union Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "5450 Lawrence Avenue East, Toronto, ON M1C 3B2",
+    "lat": 43.778817,
+    "lng": -79.140631,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Tuesdays 6:00 PM-7:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-richview-ecc",
+    "organization": "Richview Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1806 Islington Avenue, Toronto, ON M9P 3N3",
+    "lat": 43.683429,
+    "lng": -79.541184,
+    "outsideToronto": false,
+    "areaOriginal": "Etobicoke Centre",
+    "scheduleOriginal": "Mondays 2:00 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "14:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 28,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-runnymede-ecc",
+    "organization": "Runnymede Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "2178 Bloor Street West, Toronto, ON M6S 1M8",
+    "lat": 43.651961,
+    "lng": -79.473916,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 6:30 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:30",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-s-walter-stewart-ecc",
+    "organization": "S. Walter Stewart Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "170 Memorial Park Avenue, Toronto, ON M4J 2K5",
+    "lat": 43.692145,
+    "lng": -79.329681,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Wednesdays 11:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "11:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-sanderson-ecc",
+    "organization": "Sanderson Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "327 Bathurst Street, Toronto, ON M5T 1J1",
+    "lat": 43.652101,
+    "lng": -79.405463,
+    "outsideToronto": false,
+    "areaOriginal": "Spadina Fort York",
+    "scheduleOriginal": "Wednesdays 6:30 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "18:30",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-spadina-road-ecc",
+    "organization": "Spadina Road Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "10 Spadina Road, Toronto, ON M5R 2S7",
+    "lat": 43.667652,
+    "lng": -79.404641,
+    "outsideToronto": false,
+    "areaOriginal": "University Rosedale",
+    "scheduleOriginal": "Tuesdays 6:00 PM-7:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:00",
+        "end": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-st-lawrence-ecc",
+    "organization": "St Lawrence Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "171 Front Street East, Toronto, ON M5A 4H3",
+    "lat": 43.649964,
+    "lng": -79.368453,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto Centre",
+    "scheduleOriginal": "Thursdays 6:00 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-st-clair-silverthorn-ecc",
+    "organization": "St. Clair/Silverthorn Library",
+    "program": "English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1748 St. Clair Avenue West, Toronto, ON M6N 1J3",
+    "lat": 43.67425,
+    "lng": -79.460593,
+    "outsideToronto": false,
+    "areaOriginal": "University Rosedale",
+    "scheduleOriginal": "Thursdays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 29,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-toronto-reference-ecc",
+    "organization": "Toronto Reference Library",
+    "program": "LSP: Let's Speak English! English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [
+      "agency"
+    ],
+    "libraryPartner": "YMCA Newcomer Information Centre",
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to newcomers to Canada and for the YMCA Newcomer Information Centre clients only – new participants should bring their immigration documents to register.",
+    "eligibilityCategory": "members_only",
+    "audience": [],
+    "format": "in_person",
+    "address": "789 Yonge Street, Toronto, ON M4W 2G8",
+    "lat": 43.671877,
+    "lng": -79.386666,
+    "outsideToronto": false,
+    "areaOriginal": "University Rosedale",
+    "scheduleOriginal": "Wednesdays 3:00 PM-4:30 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "15:00",
+        "end": "16:30",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "Every 2nd and 4th Wednesday of the month (from the agency row). Beginners and intermediate learners are welcome. Register with the YMCA Newcomer Information Centre; new participants should bring their immigration documents. Also listed in the agency table (page 20) as \"Let’s Speak English (in-person)\" by YMCA-Newcomer Information Centre.",
+    "sourcePage": 30,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-victoria-village-ecc",
+    "organization": "Victoria Village Library",
+    "program": "LSP-English Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "libraryPartner": "TNO - The Neighbourhood Organization",
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "184 Sloane Ave, Toronto, ON M4A 2C4",
+    "lat": 43.736011,
+    "lng": -79.312909,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Wednesdays 1:30 PM-2:30 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "13:30",
+        "end": "14:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 30,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "tpl-york-woods-ecc",
+    "organization": "York Woods Library",
+    "program": "English Language Conversation Circle",
+    "section": "library",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1785 Finch Avenue West, Toronto, ON M3N 1M6",
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Thursdays 3:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "15:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 30,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.758868,
+    "lng": -79.507326
+  },
+  {
+    "id": "bayview-glen-alliance-esl",
+    "organization": "Bayview Glen Alliance Church",
+    "program": "ESL Classes",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Bayview Glen Church (Upper parking lot entrance), 300 Steeles Ave E, ON L3T 1A7",
+    "lat": 43.804384,
+    "lng": -79.394922,
+    "outsideToronto": true,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Mondays and Thursdays 10:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Cost: $50.00. To register, arrive at 9:30 AM any Monday or Thursday morning. Enter by the upper parking lot.",
+    "sourcePage": 31,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "chinese-gospel-church-scarborough-ecc",
+    "organization": "Chinese Gospel Church Scarborough",
+    "program": "Bible based English Conversation Circle (in person)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "in_person",
+    "address": "2610 Birchmount Rd, Scarborough, ON M1W 2P5",
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "Thursdays 10:30 AM-12:30 PM September to June",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "10:30",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Age 18 and above. Bible based. Runs September to June.",
+    "sourcePage": 31,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30",
+    "lat": 43.790742,
+    "lng": -79.303013
+  },
+  {
+    "id": "evangelical-presbyterian-esl",
+    "organization": "Evangelical Presbyterian Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "593 Sheppard Ave. East, North York, ON M2K 1B4",
+    "lat": 43.767632,
+    "lng": -79.383252,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Fridays 7:00 PM -8:30 PM",
+    "sessions": [
+      {
+        "day": "fri",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner and intermediate levels.",
+    "sourcePage": 31,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "flemingdon-park-ministry-conversation-class",
+    "organization": "Flemingdon Park Ministry",
+    "program": "English Conversation Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "10 Gateway Blvd, North York, ON M3C 3A1",
+    "lat": 43.709772,
+    "lng": -79.332687,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Mondays 10:00 AM -11:00 AM Tuesdays 10:00 AM-11:00 AM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 31,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "humbervale-park-baptist-esl",
+    "organization": "Humbervale Park Baptist Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "763 Royal York Rd, Toronto, ON M8Y 2T3",
+    "lat": 43.637364,
+    "lng": -79.506579,
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays 7:00 PM- 8:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner, intermediate and advanced ESL classes.",
+    "howToJoinUrl": "https://www.humbervalepark.org",
+    "linkSource": "netlip",
+    "sourcePage": 31,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "keele-street-christian-esl-speaking",
+    "organization": "Keele Street Christian Church",
+    "program": "ESL Speaking Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "97 Annette St, Toronto, ON M6P 1N7",
+    "lat": 43.663386,
+    "lng": -79.463319,
+    "outsideToronto": false,
+    "scheduleOriginal": "Saturdays: Registration: 9:30 AM Classes 10:00 AM-11:30 AM (Jan. 31 -Mar. 28; Apr. 25 - Jun 20; Sept. 26 - Dec 5, 2026)",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner to advanced levels: small-group speaking practice, some pronunciation and grammar. Registration at 9:30 AM. Terms: Jan. 31–Mar. 28, Apr. 25–Jun. 20 and Sept. 26–Dec. 5, 2026. Entrance at 97 Annette St (southeast corner of Keele and Annette).",
+    "sourcePage": 32,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "knox-presbyterian-esl",
+    "organization": "KNOX Presbyterian Church",
+    "program": "ESL Class (in person)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "630 Spadina Ave, Toronto, ON M5S 2H4",
+    "lat": 43.662477,
+    "lng": -79.402556,
+    "outsideToronto": false,
+    "areaOriginal": "Downtown",
+    "scheduleOriginal": "Mondays 6:00 PM-7:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "18:00",
+        "end": "19:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Best suited for people 16 and older who can have simple conversations in English. Spadina, south of Bloor.",
+    "sourcePage": 32,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "lansing-united-coffee-drop-in",
+    "organization": "Lansing United Church",
+    "program": "Coffee drop-in for conversation (coffee and tea)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "49 Bogert Avenue, North York, ON M2N 1K6",
+    "lat": 43.759895,
+    "lng": -79.412773,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 1:00 PM-3:00 PM (WE DO NOT MEET IN AUGUST)",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "13:00",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Drop-in. No meetings in August. The directory's program name includes the host's first name, which is left out here.",
+    "sourcePage": 32,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "light-of-the-world-esl-women",
+    "organization": "Light of the World Learning",
+    "program": "Bible-based ESL for Women",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [
+      "women"
+    ],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 7:00 PM-9:00 PM September to June",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "19:00",
+        "end": "21:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For women. Bible based. Runs September to June.",
+    "sourcePage": 32,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "morningstar-english-friend-chats",
+    "organization": "Morningstar Christian Fellowship",
+    "program": "English Friend Chats",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "7601 Sheppard Ave E, Scarborough, ON M1B 2Y7",
+    "lat": 43.80113,
+    "lng": -79.201485,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough",
+    "scheduleOriginal": "TBD",
+    "sessions": [
+      {
+        "frequency": "irregular"
+      }
+    ],
+    "notes": "Schedule to be decided.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "mt-pleasant-road-baptist-esl",
+    "organization": "Mt Pleasant Road Baptist Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "527 Mt Pleasant Rd, Toronto, ON M4S 2M4",
+    "lat": 43.70235,
+    "lng": -79.387349,
+    "outsideToronto": false,
+    "scheduleOriginal": "Mondays Registration at 7:15 PM Classes at 7:30 PM - 8:30 PM",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "19:30",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner, intermediate and advanced ESL classes. Registration at 7:15 PM.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "nycbc-esl-virtual",
+    "organization": "North York Chinese Baptist Church",
+    "program": "ESL (Level 1,2,3 and conversation)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 1:30 PM-3:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "13:30",
+        "end": "15:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Levels 1, 2, 3 and conversation.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "oak-ridges-conversation-esl",
+    "organization": "Oak Ridges Church",
+    "program": "Conversation ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "Oak Ridges Church, 8 Aubrey Ave, Richmond Hill, ON L4E 1A5",
+    "lat": 43.946371,
+    "lng": -79.457521,
+    "outsideToronto": true,
+    "areaOriginal": "Richmond Hill",
+    "scheduleOriginal": "Wednesdays and Thursdays 1:00 PM (Seasonal closures)",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "13:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "13:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Closed some seasons.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "oakwood-baptist-esl-advanced",
+    "organization": "Oakwood Baptist Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "421 Oakwood Ave, York, ON M6E 2W1",
+    "lat": 43.689329,
+    "lng": -79.439138,
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 4:00 PM – 6:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "16:00",
+        "end": "18:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Advanced level.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "oakwood-baptist-esl-beginner",
+    "organization": "Oakwood Baptist Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "421 Oakwood Ave, York, ON M6E 2W1",
+    "lat": 43.689329,
+    "lng": -79.439138,
+    "outsideToronto": false,
+    "scheduleOriginal": "Sundays 12:30 PM-1:30 PM",
+    "sessions": [
+      {
+        "day": "sun",
+        "start": "12:30",
+        "end": "13:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner level.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "oakwood-baptist-esl-intermediate",
+    "organization": "Oakwood Baptist Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "421 Oakwood Ave, York, ON M6E 2W1",
+    "lat": 43.689329,
+    "lng": -79.439138,
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 2:40 PM- 4:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "14:40",
+        "end": "16:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate level.",
+    "sourcePage": 33,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "parkway-forest-conversation-beginner",
+    "organization": "Parkway Forest Community Church",
+    "program": "English Conversation Class Beginner",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Tuesdays 6:30 PM-8:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "18:30",
+        "end": "20:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner level.",
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "parkway-forest-conversation-upper-intermediate",
+    "organization": "Parkway Forest Community Church",
+    "program": "English Conversation Class Upper Intermediate/Advanced",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 7:00 PM-8:30 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Upper intermediate and advanced level.",
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "shoreline-baptist-esl-classes",
+    "organization": "Shoreline Baptist Church",
+    "program": "ESL Classes",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "Shoreline Baptist Church, 910 Goderich St, Port Elgin, ON N0H 2C3",
+    "lat": 44.443138,
+    "lng": -81.383531,
+    "outsideToronto": true,
+    "areaOriginal": "Port Elgin (Saugeen Shores)",
+    "scheduleOriginal": "Tuesdays and Thursdays 9:30 AM– 12:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "09:30",
+        "end": "12:00",
+        "frequency": "weekly"
+      },
+      {
+        "day": "thu",
+        "start": "09:30",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "In Port Elgin, about three hours from Toronto.",
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "shoreline-baptist-esl-conversations",
+    "organization": "Shoreline Baptist Church",
+    "program": "ESL Conversations",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Shoreline Baptist Church, 910 Goderich St, Port Elgin, ON N0H 2C3",
+    "lat": 44.443138,
+    "lng": -81.383531,
+    "outsideToronto": true,
+    "areaOriginal": "Port Elgin (Saugeen Shores)",
+    "scheduleOriginal": "Thursdays 7:00 PM – 8:30 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "In Port Elgin, about three hours from Toronto.",
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "spring-garden-esl",
+    "organization": "Spring Garden Church",
+    "program": "ESL Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "112 Spring Garden Ave, North York, ON M2N 3G3",
+    "lat": 43.765487,
+    "lng": -79.406464,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Sundays 11:30 AM",
+    "sessions": [
+      {
+        "day": "sun",
+        "start": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-timothys-career-mentoring",
+    "organization": "St Timothy’s Anglican Church",
+    "program": "Career mentoring",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Church of St. Timothy, North Toronto, 100 Old Orchard Grove, Toronto, ON M5M 2E2",
+    "lat": 43.734295,
+    "lng": -79.409156,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 10:00 AM-11:00 AM (alternating Tuesdays)",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "Runs on alternating Tuesdays with reading comprehension.",
+    "sourcePage": 35,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-timothys-esl-conversation",
+    "organization": "St Timothy’s Anglican Church",
+    "program": "ESL Conversation (in person)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Church of St. Timothy, North Toronto, 100 Old Orchard Grove, Toronto, ON M5M 2E2",
+    "lat": 43.734295,
+    "lng": -79.409156,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 11:00 AM-12:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "11:00",
+        "end": "12:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Conversation and book club with parish volunteers, clergy, international students and newcomers. The ESL book club meets every two weeks before the sessions.",
+    "sourcePage": 35,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-timothys-reading-comprehension",
+    "organization": "St Timothy’s Anglican Church",
+    "program": "Reading Comprehension",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "other",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "Church of St. Timothy, North Toronto, 100 Old Orchard Grove, Toronto, ON M5M 2E2",
+    "lat": 43.734295,
+    "lng": -79.409156,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Tuesdays 10:00 AM-11:00 AM (alternating Tuesdays)",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "10:00",
+        "end": "11:00",
+        "frequency": "biweekly"
+      }
+    ],
+    "notes": "Runs on alternating Tuesdays with career mentoring.",
+    "sourcePage": 35,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-andrews-better-english-cafe",
+    "organization": "St. Andrew’s Church",
+    "program": "Better English Cafe",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "73 Simcoe Street, Toronto, ON M5J 1W9",
+    "lat": 43.647164,
+    "lng": -79.385564,
+    "outsideToronto": false,
+    "areaOriginal": "Downtown",
+    "scheduleOriginal": "Tuesdays 7:00 PM-8:30 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "In the Great Hall. Enter via Simcoe Street, opposite Roy Thomson Hall.",
+    "howToJoinUrl": "https://www.meetup.com/Better-English-Cafe/",
+    "linkSource": "netlip",
+    "sourcePage": 34,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-george-on-yonge-esl",
+    "organization": "St. George on Yonge Anglican Church",
+    "program": "ESL Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "5350 Yonge St., Toronto, ON M2N 5R5",
+    "lat": 43.774139,
+    "lng": -79.414573,
+    "outsideToronto": false,
+    "areaOriginal": "Toronto",
+    "scheduleOriginal": "Wednesdays 10:00 AM-12:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "For basic and intermediate learners. Covers the language and the basics of living in Canada.",
+    "sourcePage": 36,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "st-pauls-bloor-esl-cafe",
+    "organization": "St. Paul’s Bloor Street",
+    "program": "ESL Café",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "227 Bloor Street East, Toronto, ON M4W 1C8",
+    "lat": 43.670983,
+    "lng": -79.381834,
+    "outsideToronto": false,
+    "areaOriginal": "Downtown",
+    "scheduleOriginal": "Mondays 7:00 PM-8:30 PM September to June (drop-in)",
+    "sessions": [
+      {
+        "day": "mon",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Drop-in. Make friends and practice conversation in groups for beginner, intermediate and advanced learners. Runs September to June. Bloor and Jarvis.",
+    "sourcePage": 36,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "lighthouse-community-center-esl",
+    "organization": "The Lighthouse Community Center",
+    "program": "ESL Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "1008 Bathurst St., Toronto, ON M5R 3G7",
+    "lat": 43.670655,
+    "lng": -79.413867,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 10:00 AM -12:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Beginner and intermediate levels.",
+    "sourcePage": 37,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "peoples-church-esl-in-person",
+    "organization": "The Peoples Church",
+    "program": "ESL Class In person",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "374 Sheppard Ave East, Toronto, ON M2N 3B6",
+    "lat": 43.766022,
+    "lng": -79.393516,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 1:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "13:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Basic, intermediate and advanced levels.",
+    "sourcePage": 37,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "peoples-church-esl-virtual-basic-intermediate",
+    "organization": "The Peoples Church",
+    "program": "ESL Classes",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 1:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "13:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Basic to intermediate level.",
+    "sourcePage": 37,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "peoples-church-esl-virtual-intermediate-advanced",
+    "organization": "The Peoples Church",
+    "program": "ESL Classes",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Thursdays 1:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "13:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate to advanced level.",
+    "sourcePage": 37,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "toronto-alliance-church-esl",
+    "organization": "Toronto Alliance Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "602 Queen St W., Toronto, ON M6J 1E3",
+    "lat": 43.647228,
+    "lng": -79.404682,
+    "outsideToronto": false,
+    "scheduleOriginal": "Wednesdays 10:30 AM-11:30 AM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "10:30",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Group conversation in a friendly environment, with practical language skills.",
+    "sourcePage": 37,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "trinity-grace-esl-conversation-in-person",
+    "organization": "Trinity Grace Church",
+    "program": "ESL Conversation Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all adults – no charge",
+    "eligibilityCategory": "open",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "in_person",
+    "address": "826 Eglinton Ave E, East York, ON M4G 2L1",
+    "lat": 43.713625,
+    "lng": -79.366222,
+    "outsideToronto": false,
+    "areaOriginal": "East York/Leaside",
+    "scheduleOriginal": "Sundays (In-person) 6:30 PM",
+    "sessions": [
+      {
+        "day": "sun",
+        "start": "18:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Free.",
+    "sourcePage": 38,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "trinity-grace-esl-conversation-virtual",
+    "organization": "Trinity Grace Church",
+    "program": "ESL Conversation Class",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all adults – no charge",
+    "eligibilityCategory": "open",
+    "audience": [
+      "adults_18"
+    ],
+    "format": "virtual",
+    "outsideToronto": false,
+    "scheduleOriginal": "Sundays (Virtual) 7:00 PM",
+    "sessions": [
+      {
+        "day": "sun",
+        "start": "19:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Free.",
+    "sourcePage": 38,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wfga-all-nations-basic",
+    "organization": "Warden Full Gospel Assembly",
+    "program": "All Nations Conversations ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "2210 Warden Ave, Scarborough, ON M1T 1V6",
+    "lat": 43.779873,
+    "lng": -79.308984,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough Agincourt",
+    "scheduleOriginal": "Thursdays 2:00 PM-4:00 PM",
+    "sessions": [
+      {
+        "day": "thu",
+        "start": "14:00",
+        "end": "16:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Basic English focus.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wfga-all-nations-bible-focused",
+    "organization": "Warden Full Gospel Assembly",
+    "program": "All Nations Conversations ESL (Bible focused)",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "2210 Warden Ave, Scarborough, ON M1T 1V6",
+    "lat": 43.779873,
+    "lng": -79.308984,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough Agincourt",
+    "scheduleOriginal": "Tuesdays 7:00 PM-9:00 PM",
+    "sessions": [
+      {
+        "day": "tue",
+        "start": "19:00",
+        "end": "21:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Bible focused.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wfga-all-nations-fairview-mall",
+    "organization": "Warden Full Gospel Assembly",
+    "program": "All Nations Conversations ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "Fairview Mall Food court, 1800 Sheppard Ave E, Toronto, ON M2J 5A7",
+    "lat": 43.778281,
+    "lng": -79.343358,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Saturdays 10:00 AM-11:30 AM",
+    "sessions": [
+      {
+        "day": "sat",
+        "start": "10:00",
+        "end": "11:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Meets in the Fairview Mall food court.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wfga-all-nations-intermediate",
+    "organization": "Warden Full Gospel Assembly",
+    "program": "All Nations Conversations ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "Open to all",
+    "eligibilityCategory": "open",
+    "audience": [],
+    "format": "in_person",
+    "address": "2210 Warden Ave, Scarborough, ON M1T 1V6",
+    "lat": 43.779873,
+    "lng": -79.308984,
+    "outsideToronto": false,
+    "areaOriginal": "Scarborough Agincourt",
+    "scheduleOriginal": "Wednesdays 7:00 PM-9:00 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "19:00",
+        "end": "21:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate focus.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "wfga-all-nations-virtual-intermediate",
+    "organization": "Warden Full Gospel Assembly",
+    "program": "All Nations Conversations ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "conversation",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "virtual",
+    "outsideToronto": false,
+    "areaOriginal": "Worldwide",
+    "scheduleOriginal": "Sundays 7:00 PM-8:30 PM",
+    "sessions": [
+      {
+        "day": "sun",
+        "start": "19:00",
+        "end": "20:30",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Intermediate speaker focus.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "id": "willowdale-emanuel-united-esl",
+    "organization": "Willowdale Emanuel United Church",
+    "program": "ESL",
+    "section": "faith",
+    "alsoListedIn": [],
+    "programType": "esl_class",
+    "eligibilityOriginal": "",
+    "eligibilityCategory": "not_stated",
+    "audience": [],
+    "format": "in_person",
+    "address": "349 Kenneth Ave., Toronto, ON M2N 4V9",
+    "lat": 43.775864,
+    "lng": -79.40992,
+    "outsideToronto": false,
+    "areaOriginal": "North York",
+    "scheduleOriginal": "Wednesdays 10:00 AM- 12 PM",
+    "sessions": [
+      {
+        "day": "wed",
+        "start": "10:00",
+        "end": "12:00",
+        "frequency": "weekly"
+      }
+    ],
+    "notes": "Show up and register with the teacher.",
+    "sourcePage": 39,
+    "source": "NETLIP directory, 2nd edition, Dec. 2025",
+    "lastVerified": "2026-11-30"
+  }
+]

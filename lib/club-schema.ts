@@ -17,6 +17,7 @@ export const ELIGIBILITY_CATEGORIES = [
   "open", // anyone can join
   "priority_ircc", // open to all, priority for PR / refugees
   "ircc_eligible", // only PR, convention refugees, protected persons (and similar)
+  "ircc_and_claimants", // PR / refugees, and refugee claimants too
   "members_only", // must be a client or member of the organization
   "not_stated", // the PDF table gives no eligibility
 ] as const;

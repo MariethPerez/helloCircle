@@ -88,7 +88,7 @@ Steps:
    - **Fail** on duplicate ids.
 2. Run `findPrivacyLeaks`. **Fail** on any hit, and print each one (Req 5.3).
 3. For each section, print the number of Clubs and Sessions next to the cover counts. Print the number of library Clubs with a `libraryPartner` next to 15 (Req 5.1, 5.2).
-4. **Fail** if any link with `linkSource: "netlip"` does not appear in `data/raw/netlip.txt` (compared after removing whitespace and line breaks). This proves the link came from the PDF and was not invented (Req 4.4).
+4. **Fail** if any link with `linkSource: "netlip"` does not appear in `data/raw/netlip-plain.txt` (compared after removing whitespace and line breaks, and ignoring `https://` and a trailing `/`). This proves the link came from the PDF and was not invented (Req 4.4). The plain (non-layout) text is used here because it keeps each table cell together, so a URL wrapped over two lines becomes whole again once whitespace is removed. In the layout text, other columns sit between the two halves.
 5. **Warn** about:
    - In-person or hybrid Clubs with no address.
    - Clubs with an address but no coordinates.
@@ -107,6 +107,12 @@ async function main(): Promise<void>;
   - Sends a generic `User-Agent: HelloCircleIn-prototype/0.1`, as the Nominatim usage policy requires. No personal email is sent.
   - Waits 1.1 seconds between requests (Req 6.3).
 - Uses only `address`, never `areaOriginal` (Req 6.2).
+- Tries up to three forms of each address (`addressCandidates`):
+  1. The address as written.
+  2. The address from the street number on, because many PDF addresses start with a place name such as "SIP …" or "The Settlement Resources Networking Hub, …".
+  3. The address plus ", Toronto, ON", when it names no province.
+  It caches results, so a shared address is requested only once.
+- **Postal-area check:** if the PDF address has a postal code and the result's postal area (first 3 characters) differs, the coordinates are not saved and the club is listed for a hand check. This catches wrong pins caused by address typos in the PDF.
 - Writes the coordinates back after each success, so an interrupted run loses nothing. At the end it lists the ids it could not find (Req 6.4).
 
 ### `scripts/fetch-stations.ts`
@@ -143,7 +149,7 @@ interface Club {
   libraryPartner?: string;       // LSP partner organization (library clubs only)
   programType: "conversation" | "esl_class" | "other";
   eligibilityOriginal: string;   // exact wording, "" when the table has none
-  eligibilityCategory: "open" | "priority_ircc" | "ircc_eligible" | "members_only" | "not_stated";
+  eligibilityCategory: "open" | "priority_ircc" | "ircc_eligible" | "ircc_and_claimants" | "members_only" | "not_stated";
   audience: ("women" | "seniors_55" | "adults_18" | "families" | "students")[];  // [] if none
   format: "in_person" | "virtual" | "hybrid";
   address?: string;              // full street address as written; absent for virtual-only
@@ -177,6 +183,7 @@ interface Session {
 | `open` | Anyone can join | "Open to all", "Everyone" |
 | `priority_ircc` | Open to all, with priority for PR/refugees | "Open to all with priority for permanent residents…" |
 | `ircc_eligible` | Only PR, convention refugees, protected persons (and similar) | "Permanent Residents; Convention Refugees; Protected person" |
+| `ircc_and_claimants` | PR, convention refugees and refugee claimants | "Permanent residents; Convention refugees; Refugee claimants" |
 | `members_only` | Must be a client or member of the organization | YMCA Newcomer Information Centre members, SWIS hub students |
 | `not_stated` | The table gives no eligibility | Library rows and most faith-based rows |
 
@@ -211,7 +218,8 @@ interface Station {
 
 | File | Format | Committed |
 |---|---|---|
-| `data/raw/netlip.txt` | `pdftotext -layout` output | yes (traceability) |
+| `data/raw/netlip.txt` | `pdftotext -layout` output, used to read the tables | yes (traceability) |
+| `data/raw/netlip-plain.txt` | plain `pdftotext` output, used to check link sources | yes |
 | `data/clubs.json` | JSON array of `Club`, 2-space indent, stable order | yes |
 | `data/ttc-stations.json` | JSON array of `Station` | yes |
 
@@ -235,6 +243,7 @@ interface Station {
 | NotFound | Nominatim returns no result | Leave coordinates empty, list the id. Optionally retry with a simpler address (street + postal code) |
 | HttpError / RateLimited | Non-200 response or 429 | Wait 5 seconds and retry up to 2 times, then skip the club and continue |
 | NetworkDown | fetch throws | Stop. Already-saved coordinates are kept because each success is written immediately |
+| OverpassBusy | Overpass answers 429 or 5xx (common on the public server) | Wait 10 seconds and retry up to 2 times |
 | OverpassEmpty | The stations query returns 0 results | Exit 1 without overwriting the existing `ttc-stations.json` |
 
 ### Recovery Strategies
