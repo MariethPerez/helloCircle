@@ -7,7 +7,7 @@ import { distanceKm, timeOfDay, type Day, type EligibilityCategory } from "@/lib
 
 type StationLike = { name: string; lat: number; lng: number };
 
-const DAY_FULL: Record<Day, string> = {
+export const DAY_FULL: Record<Day, string> = {
   mon: "Monday", tue: "Tuesday", wed: "Wednesday", thu: "Thursday", fri: "Friday", sat: "Saturday", sun: "Sunday",
 };
 const DAY_SHORT: Record<Day, string> = {
