@@ -81,7 +81,9 @@ describe("ClubSchema", () => {
   });
 
   it("requires linkSource when there is a link", () => {
-    const { linkSource: _unused, ...club } = validClub;
+    // A copy of the club with linkSource removed (like `del d["key"]` in Python).
+    const club: Partial<Club> = { ...validClub };
+    delete club.linkSource;
     expect(failingPaths(club)).toContain("linkSource");
   });
 
@@ -99,7 +101,8 @@ describe("ClubSchema", () => {
   });
 
   it("rejects lat without lng", () => {
-    const { lng: _unused, ...club } = validClub;
+    const club: Partial<Club> = { ...validClub };
+    delete club.lng;
     expect(failingPaths(club)).toContain("lat");
   });
 

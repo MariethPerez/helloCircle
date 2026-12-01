@@ -129,6 +129,7 @@ export function eligibilityLabel(c: EligibilityCategory): string;  // short card
 export function sectionLabel(s: Section): "Library" | "Agency" | "Faith-based";
 export function placeLabel(c: Club, stations: Station[]): string; // "Near Christie" | "Scarborough" | "Online" | "Outside Toronto · Oakville"
 export function sessionChip(sessions: Session[]): string;        // "Thursday · 6:00 PM", "Mon & Wed · 5:00 PM", "Thursday · 6:00 PM +2 more"
+export function pinLabel(sessions: Session[]): string;           // "Thu 6:00 PM", "Every other Fri 12:00 PM" (map pins)
 export function todayInToronto(now: Date): Day;                // Intl with timeZone "America/Toronto"
 ```
 
@@ -141,7 +142,7 @@ export const TERMS: Term[];                       // Permanent Resident, Convent
 export function termsIn(text: string): Term[];    // which terms appear in a club's wording
 ```
 
-Each `plain` text is two short sentences in everyday words and ends with: "This is general information, not immigration advice." (Req 5.4, and the guardrail in section 7 of `docs/prd.md`).
+Each `plain` text is at most two short sentences in everyday words. The page adds the exported `DISCLAIMER`, "This is general information, not immigration advice.", once under the open explanations, instead of repeating it in every term (Req 5.4, and the guardrail in section 7 of `docs/prd.md`).
 
 ### Pages
 
@@ -163,11 +164,11 @@ Each `plain` text is two short sentences in everyday words and ends with: "This 
 |---|---|---|---|
 | `FindView` | Holds `filters`, `view: "list" \| "map"`, `selectedId`, `today`; calls `filterClubs` with `useMemo` | Shows the list or the map, one at a time | List and map side by side; `view` ignored |
 | `FilterBar` | Four pills (Day, Time, Near, Who can join) and "More options" | One row of pills that scrolls sideways (`overflow-x-auto`, snap); each opens a `BottomSheet` | Pills wrap; the sheet becomes a popover under the pill |
-| `BottomSheet` | Accessible panel with a title, choices, "Clear" and "Done" | Slides up from the bottom, max 85% height; ESC and backdrop close; focus is trapped and returned to the pill | Popover, same markup |
+| `BottomSheet` | Accessible panel with a title, choices, "Clear" and "Done", built on the native `<dialog>` with `showModal()`, which traps focus, closes on ESC, makes the page behind inert and returns focus to the opener | Slides up from the bottom, max 85% height; backdrop tap closes | Centered panel (used for the Area chooser only; Day, Time and Who use native selects) |
 | `NearChooser` | "Near me", station search, "Online" | Inside the sheet | Same |
 | `StationSearch` | Text box with suggestions from `stations`, filtered by `name.toLowerCase().includes(text)`, max 6 | Large text box; the suggestions are 44-pixel rows | Same |
 | `ResultSummary` | "12 clubs", the active-filter chips, and an empty state with "Undo last filter" (Req 1.7, 2.6) | Under the pills | Same |
-| `ClubList` / `ClubCard` | Cards; hovering or focusing a card sets `selectedId` | Full width, stacked | Left column (about 420 pixels), scrolls on its own |
+| `ClubList` / `ClubCard` | Cards; hovering or focusing a card sets `selectedId` | **Compact card** (chosen by the author after the first phone review, so 2–3 clubs fit per screen): 40-pixel icon, title 17 pixels, organization 15 pixels, then plain icon rows "◷ sessions" and "⌖ place · ✓ who can join" (15 pixels), then the type tag and a coral "See details ›" text link whose `::after` covers the whole card (the whole card is tappable). No address or source line (they are on the detail page) | The prototype card: chip row, address, source line, full-width coral-strong "See details" button. Left column (about 36rem) |
 | `MapToggle` | Fixed button: "Map" / "List" | `fixed bottom-4`, centered, coral, 48 pixels tall | Hidden (`lg:hidden`) |
 | `ClubMap` | react-leaflet map: pins for matches with coordinates, a label per pin, the selected pin in coral, fit to the results, attribution, and a "N clubs not on the map" note | Full screen under the header when `view === "map"` | Right column, sticky, full height |
 
@@ -179,7 +180,7 @@ Each `plain` text is two short sentences in everyday words and ends with: "This 
 - On an error, the sheet shows "We couldn't get your location. You can pick a subway station instead." and moves focus to `StationSearch`.
 - The position is put in `filters.near` and nowhere else.
 
-**Pins:** a Leaflet `divIcon` with a small pill such as "Tue 6 PM" (the first matching session). The selected club's pill is coral; other pills use the club's type colour. Clicking a pin selects it and scrolls the matching card into view (on a phone it shows a one-card preview at the bottom with "Open").
+**Pins:** below zoom 13 each club is a 20-pixel dot in its type colour (labelled pills overlapped at city zoom, as seen in the first build), with a "Zoom in to see the times" hint. From zoom 13 on, each club is a Leaflet `divIcon` with a small pill such as "Tue 6 PM" (the first matching session). The selected club always shows its pill. The selected club's pill is coral; other pills use the club's type colour. Clicking a pin selects it and scrolls the matching card into view (on a phone it shows a one-card preview at the bottom with "Open").
 
 **Map tiles:** `https://tile.openstreetmap.org/{z}/{x}/{y}.png` with the attribution "© OpenStreetMap contributors". Light demo use is within the OpenStreetMap tile policy; a production launch would move to a tile provider.
 
@@ -241,7 +242,8 @@ The page follows the detail prototype `docs/prototype/detail-wide-v1.png`. It is
 | `--color-ink-soft` | `#5C514C` | secondary text, 7.3:1 on cream |
 | `--color-coral` | `#F2645A` | decorative coral: selected-card border, logo bubble, active nav tint base. Never used behind text |
 | `--color-coral-strong` | `#CC4B41` | filled buttons ("See details", "How to join", Map/List) and the selected pin, with **white** text, 4.5:1. The prototype's lighter coral gives white text only 3.1–3.3:1, below the 4.5:1 that Req 6.7 needs for normal-size text, so filled buttons use this slightly deeper coral |
-| `--color-coral-tint` | `#FDE3DF` | active nav pill background; ink text on it |
+| `--color-coral-text` | `#B83F36` | coral **text** links ("← All clubs", "What does this mean?"): 5.3:1 on cream, 4.6:1 on chip, 4.5:1 on coral-tint. `coral-strong` is not used for text because it is only 3.7–4.3:1 on those backgrounds |
+| `--color-coral-tint` | `#FDE3DF` | active nav pill background, "How to join" box; ink text on it |
 | `--color-library` / `-tint` | teal `#0F766E` / `#CCF1EC` | library icon circle / tag; text on tint 4.5:1, white on teal 5.5:1 |
 | `--color-agency` / `-tint` | amber `#92400E` / `#FDE9C8` | agency; text on tint 6.0:1, white on amber 7.1:1 (the lighter `#B45309` was only 4.2:1 on the tint) |
 | `--color-faith` / `-tint` | violet `#6D28D9` / `#EDE4FD` | faith-based; text on tint 5.8:1, white on violet 7.1:1 |

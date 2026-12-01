@@ -42,7 +42,7 @@ Find and Detail are the first two pages of Hello Circle In. They help a newcomer
 
 #### Acceptance Criteria
 
-1. THE Club_Card SHALL show the program name, the organization, a type tag with both a color and a word (Library, Agency or Faith-based), the matching Session days and times, the place (street address or "Online"), a short who-can-join label, the source and last-checked date, and a full-width "See details" button.
+1. THE Club_Card SHALL show the program name, the organization, a type tag with both a color and a word (Library, Agency or Faith-based), the matching Session days and times, the place label (nearest station, district or "Online"), a short who-can-join label, and a "See details" link. WHILE the screen is a Wide_Screen, it SHALL also show the street address, the source and last-checked date, and a full-width "See details" button. At Phone_Width the card is compact so that two to three Clubs fit on one screen, and the whole card opens the Club_Detail_Page (author's decision after the first phone review).
 2. WHERE a Club is outside Toronto, THE Club_Card SHALL show an "Outside Toronto" label.
 3. WHERE a Club is an ESL class, THE Club_Card SHALL show an "ESL class" label.
 4. WHILE a Reference_Point is set, THE Find_Page SHALL sort the Club_Cards by distance from it, with online and unlocated Clubs after the located ones, and SHALL show each in-person Club's distance in kilometres.
@@ -58,7 +58,7 @@ Find and Detail are the first two pages of Hello Circle In. They help a newcomer
 
 1. WHILE the screen is at Phone_Width, THE Find_Page SHALL show the Club_Cards full width as the default view, with a fixed "Map" / "List" button at the bottom of the screen, within thumb reach, that switches between the list and a full-screen Club_Map.
 2. WHILE the screen is a Wide_Screen, THE Find_Page SHALL show the Club_Cards on the left and the Club_Map on the right, and SHALL hide the "Map" / "List" button.
-3. THE Club_Map SHALL show one pin for each matching Club that has coordinates, labeled with its next Session day and time.
+3. THE Club_Map SHALL show one pin for each matching Club that has coordinates, labeled with its next Session day and time from zoom level 13 on; below that zoom, where labels would overlap, it SHALL show a dot in the Club's type colour and a "Zoom in to see the times" hint.
 4. WHEN the user selects a pin or hovers over a Club_Card, THE Club_Map SHALL highlight that Club's pin in coral.
 5. THE Club_Map SHALL show the "© OpenStreetMap contributors" attribution.
 6. WHILE matching Clubs are online or have no coordinates, THE Club_Map SHALL show a note with how many matching Clubs are not on the map.
@@ -100,7 +100,7 @@ Find and Detail are the first two pages of Hello Circle In. They help a newcomer
 1. THE Hello_Circle_App SHALL define its styles for Phone_Width first and add Wide_Screen changes only as enhancements (mobile-first CSS: base styles without a media query, wider layouts with `min-width` breakpoints).
 2. WHILE the screen is 320 pixels wide, THE Hello_Circle_App SHALL show every page without horizontal scrolling and without cut-off text or buttons.
 3. WHILE the screen is at Phone_Width, THE Filter_Bar SHALL show the four filters as one row of pills that the user can swipe sideways, and each pill SHALL open its choices in a panel from the bottom of the screen.
-4. THE Hello_Circle_App SHALL use body text of at least 16 pixels and SHALL NOT disable browser zoom.
+4. THE Hello_Circle_App SHALL use running text (sentences and paragraphs) of at least 16 pixels, compact card details of at least 15 pixels and labels of at least 14 pixels, and SHALL NOT disable browser zoom.
 5. THE Hello_Circle_App SHALL use a warm cream background, coral for the main action, teal for library, amber for agency and violet for faith-based Clubs, and the Nunito font, as described in section 6 of `docs/prd.md` and shown in the prototype `docs/prototype/find-wide-v1.png`.
 6. THE Hello_Circle_App SHALL give every button, pill and link a tap target of at least 44 by 44 pixels.
 7. THE Hello_Circle_App SHALL keep a text contrast ratio of at least 4.5:1 against its background.
