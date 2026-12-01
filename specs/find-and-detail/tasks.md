@@ -89,7 +89,7 @@
 
 - [x] 8. Build the Club detail page (optional 8.4 not done as a script; three built pages were checked by hand with curl: sections present, no email)
 - [x] 8.1 Create the route
-  - Note: an unknown id shows "Club not found" but answers HTTP 200, not 404 (Next.js 16 with cacheComponents and partial prefetching streams the shell before `notFound()`; Next.js adds `noindex`). Req 5.7 is met; revisit only if a real 404 status is needed
+  - Note: with `next start` locally, an unknown id showed "Club not found" with HTTP 200; on Vercel (checked 2026-11-30) it answers a real 404. Req 5.7 is met
   - `app/club/[id]/page.tsx`: `generateStaticParams()` with every club id, await `params`, `getClub(id)`, `notFound()` for an unknown id, `generateMetadata()` with "<program> – <organization>"
   - `app/club/[id]/not-found.tsx`: "Club not found" with a link back to Find
   - _Requirements: 5.7, 7.3_
@@ -112,5 +112,6 @@
 - [x] 9. Final Checkpoint - Ensure all tests pass
   - Done: 147 tests, tsc, lint, build (151 static pages) and data:verify pass. The author reviewed Find (phone and wide) and the detail page in the browser
   - Known gaps, accepted for the demo: map pins are dots without labels below zoom 13 (Req 3.3, documented in the design); map dots are 20 pixels, smaller than the 44-pixel target (Req 6.6), but each club is also reachable from its card; the 320-pixel width was not checked by hand (the author checked at about 350 pixels)
+  - First Vercel deploy from `main` (2026-11-30): https://hello-circle-omega.vercel.app — pages 200, unknown club 404, HTTPS on, `NETLIP.pdf` and `data/raw/` not served
   - Run `npm test`, `npx tsc --noEmit`, `npm run build` and `npm run data:verify`
   - Verify all requirements are covered and review the implementation against the design and the prototypes
